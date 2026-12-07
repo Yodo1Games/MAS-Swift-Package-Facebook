@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://github.com/facebook/FBAudienceNetwork.git", exact: "6.22.0"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationFacebook ====================
@@ -31,8 +31,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationFacebook",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationFacebook/Yodo1MasMediationFacebook-5.0.0-beta.5.zip",
-            checksum: "713b4d9fc8ab4d329de0a5afc851964ee5014966b1fdae777d7e5046883e4808"
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationFacebook/Yodo1MasMediationFacebook-5.0.0-beta.6.zip",
+            checksum: "a85915541018e85eb1cc704b33920c65eb86d39fa6b77d58412778beb3ef786e"
         ),
         // ==================== Yodo1MasMediationFacebook-AppLovinMediationFacebookAdapter ====================
         .target(
@@ -46,7 +46,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationFacebookAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationFacebook/AppLovinMediationFacebookAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationFacebook/AppLovinMediationFacebookAdapter-5.0.0-beta.6.zip",
             checksum: "ef2b4d78c95b1485603f426aa5482ad49f473b840e3e616a8c060c757bb0b762"
         ),
         // ==================== Yodo1MasMediationFacebook-MetaAdapter ====================
@@ -61,7 +61,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "MetaAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationFacebook/MetaAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationFacebook/MetaAdapter-5.0.0-beta.6.zip",
             checksum: "cf26dee84ee45bef6aae7bfcf3367fc5c0e78eb74f038b18d739427387536b9d"
         ),
     ]
